@@ -1,12 +1,12 @@
 
 
-
-
 /**
  * Configure prompt-sync
  * - sigint: true allows Ctrl+C to stop the program gracefully
  */
+import createPrompt from "prompt-sync";
 const prompt = createPrompt({ sigint: true });
+export default prompt;
 
 /** Show the main menu and return the user's choice as string */
 function showMenu() {

@@ -1,4 +1,4 @@
-
+import prompt from "./prompt.js"
 // src/index.js
 const {
   showMenu,
